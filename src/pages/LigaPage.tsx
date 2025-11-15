@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { FaHome } from 'react-icons/fa';
 import Card from '../components/Card';
@@ -59,7 +59,7 @@ function LigaPage() {
 
     
     if (!liga) {
-        // Envolvemos em um wrapper de layout para o footer funcionar
+
         return (
             <div className="flex flex-col min-h-screen text-white">
                 <main className="flex-grow p-8">
@@ -71,7 +71,7 @@ function LigaPage() {
     }
     
     if (loading) {
-        // Envolvemos em um wrapper de layout para o footer funcionar
+
         return (
             <div className="flex flex-col min-h-screen text-white">
                 <main className="flex-grow p-8">
@@ -83,10 +83,9 @@ function LigaPage() {
     }
 
     return (
-        // 1. Container principal: Define a altura mínima da tela e a direção flex
+
         <div className="flex flex-col min-h-screen text-white">
             
-            {/* 2. Conteúdo principal: Deixa ele "crescer" para empurrar o footer */}
             <main className="flex-grow p-8"> 
 
                 <Link
@@ -117,10 +116,6 @@ function LigaPage() {
                     )}
                 </div>
             </main> 
-            {/* Fim do conteúdo principal */}
-
-            {/* 3. Footer: Fica fora do 'main' e do 'p-8',
-                   ocupando a largura total e sendo empurrado para baixo */}
             <Footer />
         </div>
     );

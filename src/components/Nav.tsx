@@ -15,7 +15,7 @@ const Nav = () => {
       
       <h1 className="font-bold text-xl">NH STORE</h1>
 
-      {/* DESKTOP */}
+
       <div className="hidden md:flex items-center gap-4">
 
         <a href="/" className="inline-block bg-[#1a1a1a] rounded-md font-roboto-mono hover:bg-neutral-700 transition px-6 py-3 cursor-pointer">

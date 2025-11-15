@@ -1,4 +1,4 @@
-import camisa from '../assets/Camisa 1.jpg'
+
 import fifaBgImg from '../assets/ligasAssets/FIFA/Icon.png'
 import fifaImg from '../assets/ligasAssets/FIFA/fifa_PNG11 1.png'
 import brasilheiraoImg from '../assets/ligasAssets/brasilheiraoSerieA/logo-brasileirao-512 1.png'

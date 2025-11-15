@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import  { useState, useEffect } from 'react';
 import Nav from '../components/Nav'
 import Card from '../components/Card'
 import CardLigas from '../components/CardLigas'
@@ -28,7 +28,7 @@ interface Liga {
 
 const HomePage = () => {
     const [destaques, setDestaques] = useState<Produto[]>([]);
-    const [ligasData, setLigasData] = useState<Liga[]>(ligas); 
+    const [ligasData ] = useState<Liga[]>(ligas); 
     const [reviewsData, setReviewsData] = useState<Review[]>([]);
     const [loading, setLoading] = useState(true);
 

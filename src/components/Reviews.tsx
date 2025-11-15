@@ -23,9 +23,7 @@ const ReviewCard = ({
     <figure
       className={cn(
         "relative h-full w-64 cursor-pointer overflow-hidden rounded-xl border p-4",
-        // light styles
         "border-gray-950/[.1] bg-black hover:bg-black",
-        // dark styles
         "dark:border-gray-50/[.1] dark:bg-black dark:hover:bg-black"
       )}
     >
